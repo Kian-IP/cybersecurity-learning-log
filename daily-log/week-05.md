@@ -14,8 +14,15 @@ I learned most of these things in the tryhackme pre-security path , so this was 
 In tryhackme, I studied Networking secure protocols. TLS , how it secures (HTTP , SMTP , POP3 and etc) and if the packets are not send securley over TLS then anyone listening to the packets can intercept and possibly steal valuabel information such as login credentials.
 
 
-### Day 2 - December 27
-[Daily entry]
+### Day 2 - December 26
+
+- **Google Cybersecurity Certificate:** Learned about network intrusion, interception attacks, backdoors, DoS attacks, and their different types.
+- **TryHackMe:** Completed the *Wireshark: The Basics* room.
+- Gained hands-on experience with packet dissection, navigation, filtering, and identifying specific packets.
+- Learned how to inspect network traffic and analyze packet information.
+- Understood how attackers can intercept and read sensitive data transmitted through unencrypted protocols.
+
+Tommorows goals: Learn about tcpdumb and complete the room in tryhackme , complete the google cybersecurity course and try to finish the section
 
 ## Weekly Summary
 
