@@ -1,6 +1,6 @@
-# Week 05 - Cybersecurity Learning Log
+# Week 06 - Cybersecurity Learning Log
 
-**Period:** December 25 - December 27
+**Period:** December 28 - January 3
 
 ## Study Sessions
 
@@ -8,6 +8,8 @@
 **Google Cybersecurity Certificate**
 - Started the Tools of the Trade: Linux and SQL course.
 - Completed the first module and reviewed the fundamentals of Linux and SQL.
+
+
 **TryHackMe - Nmap: The Basics**
 - Studied the fundamentals of Nmap, a network scanning and enumeration tool.
 - Learned how to discover hosts and identify open ports.
