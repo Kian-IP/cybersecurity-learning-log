@@ -18,6 +18,7 @@
 
 
 ### Day 2 - December 29
+Published simple-password-strength-analyzer , a simple Python tool that rates password strength, detects common passwords and personal information, and suggests improvements.
 
 
 ### Day 3 - December 30
